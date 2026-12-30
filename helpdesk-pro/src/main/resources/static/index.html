@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IT HelpDesk Pro</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>IT HelpDesk Pro</h1>
+<main>
+<form id="form">
+  <h2>Raise a ticket</h2>
+  <label>Your name<input name="name" required></label>
+  <label>Email<input name="email" type="email" required></label>
+  <label>Title<input name="title" maxlength="255" required></label>
+  <label>Describe the issue<textarea name="description" rows="4" maxlength="2000" required></textarea></label>
+  <label>Category<select name="category"><option>HARDWARE</option><option>SOFTWARE</option><option>NETWORK</option><option>ACCESS</option></select></label>
+  <label>Priority<select name="priority"><option>LOW</option><option selected>MEDIUM</option><option>HIGH</option></select></label>
+  <button>Create ticket</button>
+</form>
+<section>
+  <h2>Tickets</h2>
+  <label>Show<select id="filter"><option value="">All</option><option>PENDING</option><option>IN_PROGRESS</option><option>RESOLVED</option></select></label>
+  <p id="message" role="status"></p>
+  <div id="list"></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>
